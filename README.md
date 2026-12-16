@@ -1,16 +1,22 @@
-## Hi there 👋
+## Xing-Yu Li · 李星宇
 
-<!--
-**xyli9596/xyli9596** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Complex analysis, complex differential equations, and transcendental dynamics. [Academic homepage](https://xyli9596.github.io/) · [中文主页](https://xyli9596.github.io/zh.html)
 
-Here are some ideas to get you started:
+### Books and classical references · 书籍与经典文献
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Lean 4 projects on selected results from these books.
+
+- [Levin, *Distribution of Zeros of Entire Functions*](https://github.com/xyli9596/levin-entire-functions-lean) — Completely regular growth and exceptional disks.
+- [Ince, *Ordinary Differential Equations*](https://github.com/xyli9596/ince-ordinary-differential-equations-lean) — Periodic translation and preliminaries for Floquet theory.
+- [Wasow, *Asymptotic Expansions for Ordinary Differential Equations*](https://github.com/xyli9596/wasow-asymptotics-lean) — Formal reduction and normal forms along rays.
+
+### Lean formalizations of my papers · 本人及合著论文的形式化
+
+- [Global zero distribution and pluripolar exceptional cones](https://github.com/xyli9596/zero-density-lean-supplement) — All 25 numbered results of arXiv:2611.12670v1.
+- [Completely regular growth and zero distribution](https://github.com/xyli9596/crg-growth-and-zero-distribution) — Lean supplement to arXiv:2409.14492.
+- [Li–Wang–Wen representation theorems](https://github.com/xyli9596/li-wang-wen-representation-lean) — Finite-order solutions of equations with exponential-sum coefficients.
+- [Torus actions and duality for exponential polynomial solutions](https://github.com/xyli9596/hitw-problem-6-lean) — Lean supplement for the paper on HITW Problem 6.
+
+### Other projects · 其他项目
+
+- [Academic homepage source](https://github.com/xyli9596/xyli9596.github.io) — Bilingual site with publications and formalization projects.
