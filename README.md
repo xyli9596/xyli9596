@@ -2,6 +2,10 @@
 
 Complex analysis, complex differential equations, and transcendental dynamics. [Academic homepage](https://xyli9596.github.io/) · [中文主页](https://xyli9596.github.io/zh.html)
 
+### New preprint · 新预印本
+
+- [Escaping sets of exponential sums and the algebraic independence of critical orbits](https://hexagonmath.org/2612.10618) — On Question 9.17 of Bergweiler and Rempe. The Lean archive will be released separately.
+
 ### Books and classical references · 书籍与经典文献
 
 Lean 4 projects on selected results from these books.
