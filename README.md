@@ -2,9 +2,10 @@
 
 Complex analysis, complex differential equations, and transcendental dynamics. [Academic homepage](https://xyli9596.github.io/) · [中文主页](https://xyli9596.github.io/zh.html)
 
-### New preprint · 新预印本
+### New preprints · 新预印本
 
 - [Escaping sets of exponential sums and the algebraic independence of critical orbits](https://hexagonmath.org/2612.10618) — On Question 9.17 of Bergweiler and Rempe. The Lean archive will be released separately.
+- [Dimensions of fast escaping sets in direct tracts](https://hexagonmath.org/2612.09530) — With Weiwei Cui. On Questions 9.8, 9.9, 9.10 and 9.14 of Bergweiler and Rempe.
 
 ### Books and classical references · 书籍与经典文献
 
